@@ -1,0 +1,1 @@
+/* Global test setup. Keep it empty unless a native module needs a stub. */
